@@ -1,6 +1,6 @@
 
 
-Download from [**Google Drive**][gdrive].
+Supported Amiga games are available on [**Google Drive**][gdrive].
 
 Titles can be downloaded individually, or in one complete zip file
 (AutoSwap.zip).
