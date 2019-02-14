@@ -5,8 +5,11 @@ games for the Commodore Amiga.
 ### Download
 - [**Download Games**](Downloads)
 
+### HowTo
+- [Build From Source](Building-From-Source)
+- [Patch A Trackload Game](HowTo-Patch-A-Trackload-Game)
+
 ### Support
-- [Building From Source](Building-From-Source)
 - [Facebook][facebook]
 
 ### [Special Thanks](Special-Thanks)
