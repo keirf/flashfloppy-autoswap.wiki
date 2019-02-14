@@ -3,7 +3,8 @@
 
 ## Support
 - [Building From Source](Building-From-Source)
-- [Special Thanks](Special-Thanks)
 - [Facebook][facebook]
+
+## [Special Thanks](Special-Thanks)
 
 [facebook]: https://www.facebook.com/groups/flashfloppy/
