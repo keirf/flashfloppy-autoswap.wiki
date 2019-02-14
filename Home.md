@@ -7,7 +7,7 @@ games for the Commodore Amiga.
 
 ### Support
 - [Building From Source](Building-From-Source)
-- [Credits](Credits)
+- [Special Thanks](Special-Thanks)
 - [Facebook][facebook]
 
 [facebook]: https://www.facebook.com/groups/flashfloppy/

@@ -1,5 +1,5 @@
 
-Thanks are due to:
+Special thanks are due to:
 
 * **JOTD / WHDLoad** For his fixes and cracks, which I frequently borrowed
 in outline or literally lifted into my own patches.
