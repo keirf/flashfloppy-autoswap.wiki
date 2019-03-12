@@ -54,6 +54,8 @@ Python PIP. On Ubuntu for example:
  # pip install --user amitools
 ```
 
+Note that user install of amitools will require `~/.local/bin` on your PATH.
+
 ### disk-analyse: Disk image transcoding
 
 If you are going to convert IPF images to ADF (see **Installing
