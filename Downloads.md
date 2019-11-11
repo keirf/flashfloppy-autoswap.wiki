@@ -7,6 +7,7 @@ Titles can be downloaded individually, or in one complete zip file
 
 Supported titles:
 - Beneath a Steel Sky
+- Gobliiins
 - Indiana Jones and the Fate of Atlantis
 - The Secret of Monkey Island
 - Monkey Island 2: LeChuck's Revenge

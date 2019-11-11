@@ -121,6 +121,14 @@ These should be copied to the folder **MortalKombat/FL_Crack** in
 this Git repository. The ADF files should be named mk_01.adf, mk_02.adf
 and mk_03.adf.
 
+### Gobliiins
+
+The Crystal crack is required
+(**Gobliiins (1991)(Coktel Vision)(M5)[cr CSL](Disk x of 3).adf**).
+These should be copied to the folder **gobliiins/CSL_Crack** in this Git
+repository. The ADF files should be named Gobliiins01.adf, Gobliiiins02.adf
+and Gobliiins03.adf.
+
 ## Building everything
 
 With everything set up, building the set of patched game titles for
