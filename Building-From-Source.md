@@ -14,17 +14,17 @@ along with instructions on how to install them in various
 environments.  The build can be done to a private path in your home
 directory, for example:
 ```
- # cd $HOME
- # mkdir -p install
- # git clone https://github.com/bebbo/amiga-gcc
- # cd amiga-gcc ; make update
- # make all -j8 PREFIX=$HOME/install
+cd $HOME
+mkdir -p install
+git clone https://github.com/bebbo/amiga-gcc
+cd amiga-gcc ; make update
+make all -j8 PREFIX=$HOME/install
 ```
 
 The compiler must be on your PATH when building other prerequisites
 and the game patches themselves:
 ```
- # export PATH=$HOME/install/bin:$PATH
+export PATH=$HOME/install/bin:$PATH
 ```
 
 ### Python v3 and packages
@@ -32,8 +32,8 @@ and the game patches themselves:
 Install Python v3 and the `crcmod` package. These can be
 installed on Ubuntu as follows:
 ```
- # sudo apt install python3 python3-pip
- # pip3 install --user crcmod
+sudo apt install python3 python3-pip
+pip3 install --user crcmod
 ```
 
 ### File packer
@@ -41,8 +41,9 @@ installed on Ubuntu as follows:
 Build and install my Amiga file packer. This can be built in a local
 folder and does not require full installation:
 ```
- # git clone https://github.com/keirf/Amiga-Stuff.git
- # cd Amiga-Stuff/inflate && make
+sudo apt install zopfli
+git clone https://github.com/keirf/Amiga-Stuff.git
+cd Amiga-Stuff/inflate && make
 ```
 
 ### xdftool: ADF image manipulation
@@ -50,8 +51,8 @@ folder and does not require full installation:
 This requires Python, and the package itself can be installed via
 Python PIP. On Ubuntu for example:
 ```
- # sudo apt install python python-pip
- # pip install --user amitools
+sudo apt install python python-pip
+pip install --user amitools
 ```
 
 Note that user install of amitools will require `~/.local/bin` on your PATH.
@@ -66,16 +67,16 @@ paying particular attention to the section **IPF & CT Raw support**.
 
 IPF images can then be converted to ADF by:
 ```
- # disk-analyse in.ipf out.adf
+disk-analyse in.ipf out.adf
 ```
 
 ## Creating the build tree
 
 Install prerequisites as above. Then:
 ```
- # git clone https://github.com/keirf/FF_AutoSwap.git
- # cd FF_AutoSwap
- # ln -s path/to/Amiga-Stuff/inflate pack
+git clone https://github.com/keirf/FF_AutoSwap.git
+cd FF_AutoSwap
+ln -s path/to/Amiga-Stuff/inflate pack
 ```
 
 ## Installing original disk images
@@ -134,15 +135,15 @@ and Gobliiins03.adf.
 With everything set up, building the set of patched game titles for
 distribution is as simple as:
 ```
- # cd FF_AutoSwap
- # make dist
+cd FF_AutoSwap
+make dist
 ```
 
 ## Building one title
 
 If you wish to build only one title then run make from the title's subfolder. For example:
 ```
- # cd monkey1 && make
+cd monkey1 && make
 ```
 
 #### Important Note
