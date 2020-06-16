@@ -130,6 +130,13 @@ These should be copied to the folder **gobliiins/CSL_Crack** in this Git
 repository. The ADF files should be named Gobliiins01.adf, Gobliiiins02.adf
 and Gobliiins03.adf.
 
+### Flashback
+
+The cracked version hosted on Emuparadise is required
+([**www.emuparadise.me/Amiga_ROMs/Flashback/6173**](https://www.emuparadise.me/Amiga_ROMs/Flashback/6173)).
+These should be copied to the folder **Flashback/Orig** in this Git
+repository. The ADF files should be named Flashback_Disk1.adf, and so on.
+
 ## Building everything
 
 With everything set up, building the set of patched game titles for
