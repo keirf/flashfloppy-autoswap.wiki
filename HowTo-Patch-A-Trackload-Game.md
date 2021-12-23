@@ -21,7 +21,7 @@ point: we can be pretty confident that the crack will be 100% and will not
 introduce any more bugs or problems than the original game (and will
 most likely have fewer!).
 
-## FF_AutoSwap
+## flashfloppy-autoswap
 
 The first step is to set up your build environment. Download the
 AutoSwap source repository and build the Mortal Kombat patch by
@@ -39,7 +39,7 @@ which is what we will discuss here.
 After following the build steps above to build the full patch, you can
 now inspect and build the minimal patch:
 ```
- # cd FF_AutoSwap/MortalKombat/minimal_example
+ # cd flashfloppy-autoswap/MortalKombat/minimal_example
  # make
 ```
 

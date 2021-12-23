@@ -1,5 +1,5 @@
 
-[FlashFloppy](https://github.com/keirf/FlashFloppy/wiki) AutoSwap
+[FlashFloppy](https://github.com/keirf/flashfloppy/wiki) AutoSwap
 games for the Commodore Amiga.
 
 ### Download

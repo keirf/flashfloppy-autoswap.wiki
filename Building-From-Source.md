@@ -74,8 +74,8 @@ disk-analyse in.ipf out.adf
 
 Install prerequisites as above. Then:
 ```
-git clone https://github.com/keirf/FF_AutoSwap.git
-cd FF_AutoSwap
+git clone https://github.com/keirf/flashfloppy-autoswap.git
+cd flashfloppy-autoswap
 ln -s path/to/Amiga-Stuff/inflate pack
 ```
 
@@ -142,7 +142,7 @@ repository. The ADF files should be named Flashback_Disk1.adf, and so on.
 With everything set up, building the set of patched game titles for
 distribution is as simple as:
 ```
-cd FF_AutoSwap
+cd flashfloppy-autoswap
 make dist
 ```
 
